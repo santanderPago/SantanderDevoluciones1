@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transferencia en Proceso - Santander</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="logo-container">
+                <img src="logo.png" alt="Logo Santander" class="logo">
+            </div>
+            
+            <div class="status-section">
+                <div class="status-indicator">
+                    <div class="spinner"></div>
+                </div>
+                <h1 class="status-title">Transferencia en Proceso</h1>
+            </div>
+
+            <div class="info-section">
+                <div class="info-row">
+                    <span class="label">Monto:</span>
+                    <span class="value amount">$8,852.00 MXN</span>
+                </div>
+
+                <div class="info-row">
+                    <span class="label">Fecha:</span>
+                    <span class="value" id="fecha">-</span>
+                </div>
+
+                <div class="info-row">
+                    <span class="label">Código de Rastreo:</span>
+                    <span class="value tracking-code" id="codigoRastreo">-</span>
+                </div>
+            </div>
+
+            <div class="accounts-section">
+                <div class="account-card">
+                    <div class="account-header">
+                        <span class="account-label">Cuenta Origen</span>
+                    </div>
+                    <div class="account-number">4152 3138 1234 9823</div>
+                </div>
+
+                <div class="arrow-down">↓</div>
+
+                <div class="account-card destination">
+                    <div class="account-header">
+                        <span class="account-label">Cuenta Destino</span>
+                    </div>
+                    <div class="account-number">5579 9791 3778 0774</div>
+                    <div class="account-name">Rosa Isela Castillo Ochoa</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

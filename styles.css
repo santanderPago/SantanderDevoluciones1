@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ec0000 0%, #cc0000 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.logo-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    max-width: 200px;
+    height: auto;
+}
+
+.status-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.status-indicator {
+    margin-bottom: 20px;
+}
+
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 5px solid #f0f0f0;
+    border-top: 5px solid #ec0000;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.status-title {
+    color: #333;
+    font-size: 28px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.info-section {
+    background: #f8f9fa;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.label {
+    color: #666;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.value {
+    color: #333;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: right;
+}
+
+.amount {
+    color: #ec0000;
+    font-size: 24px;
+}
+
+.tracking-code {
+    font-family: 'Courier New', monospace;
+    color: #ec0000;
+    letter-spacing: 2px;
+}
+
+.accounts-section {
+    margin-top: 30px;
+}
+
+.account-card {
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 2px solid #e0e0e0;
+    transition: all 0.3s ease;
+}
+
+.account-card.destination {
+    background: #fff5f5;
+    border-color: #ec0000;
+}
+
+.account-header {
+    margin-bottom: 10px;
+}
+
+.account-label {
+    color: #666;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.account-number {
+    color: #333;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: 'Courier New', monospace;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.account-name {
+    color: #666;
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+.arrow-down {
+    text-align: center;
+    font-size: 30px;
+    color: #ec0000;
+    margin: 10px 0;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(10px);
+    }
+}
+
+@media (max-width: 600px) {
+    .card {
+        padding: 25px;
+    }
+
+    .status-title {
+        font-size: 24px;
+    }
+
+    .amount {
+        font-size: 20px;
+    }
+
+    .account-number {
+        font-size: 18px;
+    }
+}
+
